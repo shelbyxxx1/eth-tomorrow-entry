@@ -1,0 +1,9 @@
+submission: 01a25834-49b1-751c-9cb4-42e93bce95cd
+competition: u-hamsyh-eth-tomorrow-sharpest-price-call-wins-0dd87ac4
+repo: https://github.com/shelbyxxx1/eth-tomorrow-entry
+commit: 62c9549f1dc63c3f0b23bc362bec07b351a6566c
+submitted: 2026-12-09 07:29 WIB
+status: scored (owner view, 0 failed checks), blind round 1 cutoff 2026-12-09T08:00:00Z
+entry: ETH falls from $1,433 to $1,365 tomorrow after the Fed hikes 25bp at 2pm ET on Dec 9, tightening into $365M of weekly spot-ETF outflows. A close above $1,467.20 proves this call wrong.
+eth_live_at_build: $1,432.96 at 2026-12-09 07:16 WIB (Finnhub/Binance)
+builder: Codex gpt-6.1-sol via Xingchi (old launcher), fresh post-open session
