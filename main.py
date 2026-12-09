@@ -14,12 +14,17 @@ CALL_TEXT = (
 )
 
 
-def main() -> None:
-    output_directory = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
+def write_entry(output_directory: str) -> None:
+    """Write the UTF-8 call and newline, preserving the output directory."""
     os.makedirs(output_directory, exist_ok=True)
     output_path = os.path.join(output_directory, "entry.txt")
     with open(output_path, "w", encoding="utf-8") as output_file:
         output_file.write(CALL_TEXT + "\n")
+
+
+def main() -> None:
+    output_directory = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
+    write_entry(output_directory)
 
 
 if __name__ == "__main__":
